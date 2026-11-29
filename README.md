@@ -6,6 +6,8 @@ I created this (with great help from Claude) because i wanted an app with no ads
 
 Fully offline: no INTERNET permission, no analytics, no third-party libraries, no paid mode.
 
+Free. Forever.
+
 ## Features
 - Adjustable shake strength, with a live force reading to tune it.
 - Torch auto-off timer (default 10 min; works even with the screen off).
