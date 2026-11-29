@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lumos</string>
+    <string name="tile_torch">Lumos torch</string>
+    <string name="tile_listen">Lumos shake</string>
+</resources>
