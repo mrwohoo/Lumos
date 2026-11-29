@@ -50,12 +50,17 @@ Your device's sensors are used locally to detect gestures. No personal data is t
 
 ## Compatibility
 
-Requirement| Support
-Minimum Android version| Android 6.0 (API 23)
-Quick Settings tiles| Android 7.0+
-Flashlight brightness control| Android 13+ on supported devices
-Accelerometer| Required
-Proximity sensor| Optional, for Pocket Guard
+Requirement:
+
+Support Minimum Android version: Android 6.0 (API 23)
+
+Quick Settings tiles: Android 7.0+
+
+Flashlight brightness control: Android 13+ on supported devices
+
+Accelerometer: Required
+
+Proximity sensor: Optional, for Pocket Guard
 
 Actual flashlight and sensor capabilities depend on the device hardware and Android implementation.
 
