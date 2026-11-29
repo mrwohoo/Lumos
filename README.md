@@ -14,12 +14,7 @@ Fully offline: no INTERNET permission, no analytics, no third-party libraries.
   Pull down the panel, tap the pencil/edit icon, drag the tiles in.
 
 ## Build
-Needs JDK 17 and the Android SDK (platform 34, build-tools 34), or Code On The Go on the phone.
-
-    gradle wrapper          # once, if you don't have gradlew yet
-    ./gradlew assembleDebug
-
-APK: app/build/outputs/apk/debug/app-debug.apk
+Needs JDK 17 and the Android SDK (platform 34, build-tools 34)
 
 ## First run
 1. Allow notifications (Android needs the "Lumos is listening" notification to keep
@@ -31,4 +26,5 @@ APK: app/build/outputs/apk/debug/app-debug.apk
 Timing constants (min gap, max gap, cooldown) are at the bottom of ShakeService.kt.
 
 ## License
-Pick one before sharing (GPL-3.0-or-later is a good fit).
+GPL-3.0.0
+
