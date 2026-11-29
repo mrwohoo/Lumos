@@ -1,4 +1,4 @@
-# Lumos
+## Lumos
 
 Shake your phone twice, the torch toggles. Works on Android 6.0+ (API 23). It uses the
 accelerometer, not the gyroscope, so any phone with a flash and a motion sensor will do.
