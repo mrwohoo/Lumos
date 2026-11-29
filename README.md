@@ -15,14 +15,23 @@ Free. Open source. Offline. Forever.
 ## Features
 
 • Adjustable shake strength, with a live force reading to tune it.
+
 • Lumos Maxima: shake twice to switch on, a third shake right after = full brightness (Android 13+ phones with torch levels).
+
 • Learn my shake: do your normal double shake for ten seconds and Lumos sets the strength for you.
+
 • Sleep when still: with the screen off, stop listening after the phone has lain still for 2-30 min; wakes on motion or screen on.
+
 • Torch auto-off timer (default 10 min; works even with the screen off).
+
 • When to listen: Always / Screen on only / Active hours (screen-off listening only in a window).
+
 • Pocket guard: ignore shakes while the proximity sensor is covered (off by default).
+
 • Torch brightness (Android 13+ phones that support it).
+
 • Morse code: type a message, see the dots and dashes, blink it out (5-20 WPM, optional repeat). Runs while the app is open; it keeps the screen awake and stops if you leave.
+
 • Quick Settings tiles (Android 7+): "Lumos torch" and "Lumos shake". Pull down the panel, tap the pencil/edit icon, drag the tiles in.
 
 
