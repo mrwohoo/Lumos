@@ -1,8 +1,10 @@
 # Lumos
 
-Shake your phone twice, the torch toggles. Works on Android 6.0+ (API 23). It uses the
-accelerometer, not the gyroscope, so any phone with a flash and a motion sensor will do.
-Fully offline: no INTERNET permission, no analytics, no third-party libraries.
+Lumos is a light weight, open source shake flashlight application for Android. Shake your phone twice, the torch toggles.
+
+I created this (with great help from Claude) because i wanted an app with no ads, tracking, online features or 'pro' paid versions. This works on Android 6.0+ and upwards.
+
+Fully offline: no INTERNET permission, no analytics, no third-party libraries, no paid mode.
 
 ## Features
 - Adjustable shake strength, with a live force reading to tune it.
