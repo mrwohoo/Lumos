@@ -103,6 +103,6 @@ See the "LICENSE" file for the full licence text.
 
 ---
 
-##Lumos is an independent, community-oriented project. It is not affiliated with or endorsed by any other product or franchise.
+## Lumos is an independent, community-oriented project. It is not affiliated with or endorsed by any other product or franchise.
 
 LUMOS — Nothing more than light.
